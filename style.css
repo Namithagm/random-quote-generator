@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e3f2fd;
+}
+
+.container {
+    width: 400px;
+    margin: 150px auto;
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #0d47a1;
+}
+
+#quote {
+    margin: 20px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #0d47a1;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1565c0;
+}
+button:active {
+    background: #0d47a1;
+}
